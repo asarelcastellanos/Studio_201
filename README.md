@@ -34,6 +34,7 @@ The installed files point back into this repo, so there is no copy to drift.
 | `skills/writing-code/` | Code and code comments |
 | `skills/web-accessibility/` | WCAG 2.2 AA rules and how to check them |
 | `skills/web-performance/` | Core Web Vitals and the Lighthouse check |
+| `skills/web-seo/` | Search metadata, link previews, and structured data |
 | `skills/browser-check/` | How to open, view, and use a page in a browser |
 | `sync` | The installer |
 | `AGENTS.md` | Instructions for agents editing this repo |
