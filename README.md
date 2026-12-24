@@ -32,6 +32,7 @@ The installed files point back into this repo, so there is no copy to drift.
 |---|---|
 | `global/AGENTS.md` | Writing preferences for every agent, in every project |
 | `skills/writing-code/` | Code and code comments |
+| `skills/browser-check/` | How to open, view, and use a page in a browser |
 | `sync` | The installer |
 | `AGENTS.md` | Instructions for agents editing this repo |
 
