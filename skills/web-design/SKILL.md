@@ -18,7 +18,7 @@ A generic page comes from choices nobody made. Decide the design first, build it
 Write this plan first, in five lines:
 
 1. **Job:** who the page is for and the one thing it must get them to do.
-2. **Kind:** a marketing page or a tool. A tool or dashboard is dense and quiet. It has no hero, and the user's data comes first.
+2. **Kind:** a marketing page, a tool, or a public data page. A tool or dashboard is dense and quiet. It has no hero, and the user's data comes first. A public data page shows figures to people who came with one question. It is not a dashboard: see "Public data pages".
 3. **Color:** four to six hex values with roles: background, surface, text, muted text, one accent.
 4. **Type:** one or two typefaces and the role of each.
 5. **Signature:** the one memorable thing, taken from the product's own world: its materials, its trade, its vocabulary. Everything else stays quiet.
@@ -37,6 +37,23 @@ These appear when nothing was decided. None is banned, but each needs a reason t
 - **Icons:** emoji or Unicode symbols as icons. Hand-drawn SVG illustrations. Use the project's icon set, one real icon library, or none.
 - **Copy:** elevate, seamless, supercharge, unlock. "Not X. Y." An arrow after every link. "A · B · C" strings. John Doe and Acme.
 
+## Public data pages
+
+A report, a score, a set of results, or statistics about a place or a service. These pages feel crowded because of their numbers, not their words.
+
+- **The first phone screen holds one answer:** what this is about, one sentence with at most one main number, and at most one drawing. No row of stats.
+- **Budget what is visible.** At 390 px wide, aim for three or fewer separate figures and two or fewer controls per screen. On desktop, four and three. Dates count as figures. One small chart with its own labels counts as one. Calm reference pages show one or two.
+- **One question per section,** with a heading that says the answer. Do not set two answers side by side on desktop to fill the width.
+- **Space between sections is about four times the space inside them:** 96 px or more on a phone, about 144 to 176 px on desktop.
+- **Three levels of detail.** First the sentence and the drawing. Then the same sentence for the reader's own place, time, or item. Then the full tables, closed in `<details>`. If level three is open at the start, the page is a dashboard again.
+- **Turn a form into a sentence when it has two or three choices:** "I call on [Monday] in the [morning]", with real `<select>` elements inside it. The answer changes in place, and the choice goes in the address so a link brings it back.
+- **Advice before evidence:** "Call after 11 am", then the figure behind it.
+- **Method in three short lines** where the reader needs it: what was counted, when, how many. The rest sits one step away.
+
+To cut a crowded page, count figures and controls on each screen first. Remove, merge, or fold numbers until it meets the budget. Only then adjust the spacing. Extra space around too many numbers makes a longer crowded page.
+
+For the charts themselves, use the charts skill.
+
 ## The floor every page meets
 
 - **Text:** body at 16 px or larger, line height about 1.5, lines of 45 to 75 characters. Heading sizes step by at least 1.25 times. `text-wrap: balance` on headings, `tabular-nums` on numbers in columns.
@@ -53,7 +70,7 @@ These appear when nothing was decided. None is banned, but each needs a reason t
 The code is not the design. The rendered page is.
 
 1. Open the page in a browser and take screenshots at 375 px and 1280 px wide. The browser-check skill says how.
-2. Compare them with the plan, the defaults list, and the floor. Look for what the code hides: text that overflows, uneven gaps, weak contrast, a crowded mobile layout.
+2. Compare them with the plan, the defaults list, and the floor. Look for what the code hides: text that overflows, uneven gaps, weak contrast, a crowded mobile layout. On a public data page, count the figures and controls on each phone screen.
 3. Fix what you find and look again. Stop after three rounds.
 
 If the session has no way to render the page, say the design was not checked by eye.
