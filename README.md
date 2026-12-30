@@ -37,6 +37,7 @@ The installed files point back into this repo, so there is no copy to drift.
 | `skills/web-performance/` | Core Web Vitals and the Lighthouse check |
 | `skills/web-seo/` | Search metadata, link previews, and structured data |
 | `skills/web-motion/` | Animation timing, easing, and reduced motion |
+| `skills/share-cards/` | Images made to be shared, and their share, copy, and save buttons |
 | `skills/browser-check/` | How to open, view, and use a page in a browser |
 | `sync` | The installer |
 | `AGENTS.md` | Instructions for agents editing this repo |
